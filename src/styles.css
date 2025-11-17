@@ -1,3 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  font-size:10px;
+}
+
 body {
-  background-color: rebeccapurple;
+  display: grid;
+  height: 100vh;
+  grid-template-rows: auto auto 1fr auto;
+}
+
+header,
+footer {
+  background-color:darkblue;
+  color:white;
+  font-size: 1.8rem;
+  text-align: center;
+}
+
+.dropdown-1 {
+  display: grid;
+  grid-auto-rows: min-content;
+  position: relative;
+  width: 20rem;
+}
+
+.dropdown-target {
+  text-align: center;
+  font-size: 2.4rem;
+  background-color:darkred;
+  color: white;
+  cursor: pointer;
+  width:100%;
+}
+
+ul {
+  list-style-type: none;
+}
+
+ul li button {
+  width: 20rem;
+  padding: 0.25em 0.5em;
+  background-color: white;
+  color: darkred;
+  border: none;
+  font-size:1.8rem;
+  transition: 0.3s;
+}
+
+ul li button:hover {
+  background-color: darkred;
+  color: white;
+  font-weight: bold;
+}
+
+.dropdown-menu {
+  border: 2px solid darkred;
+  position: absolute;
+  left: 0;
+  top: 100%;
+  width: 100%;
+  display:none;
+}
+
+.carousel {
+  display: grid;
+  justify-items: center;
+  grid-auto-rows: min-content;
+  grid-template-columns: 1fr;
+}
+
+.carousel-frame {
+  position:relative;
+  height: 512px;
+  width: 512px;
+  overflow: hidden;
+}
+.carousel-list {
+  position:relative;
+  display: flex;
+  transition: 0.5s;
+}
+
+.carousel-nav {
+  width: 512px;
+  display: flex;
+  justify-content: space-between;
+  margin: .75em;
+}
+
+.link-circle {
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+  border: 3px solid darkgreen;
+  background-color: white;
+  transition: 0.4s;
+}
+
+.link-circle.active {
+  background-color: darkgreen;
+}
+
+.nav-left,
+.nav-right {
+  height: 50px;
+  width: 50px;
+  font-size: 3.2rem;
+  display: flex;
+  align-items: top;
+  justify-content: flex-start;
+  flex-direction: column;
+}
+
+.image-1 {
+  right: 0;
+}
+
+.image-2 {
+  right: 512px;
+}
+
+.image-3 {
+  right: 1024px;
+}
+
+.image-4 {
+  right: 1536px;
+}
+
+.image-5 {
+  right: 2048px;
 }
