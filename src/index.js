@@ -76,7 +76,7 @@ navRight.addEventListener('click', () => {
 });
 
 function autoClick() {
-  navRight. click();
+  navRight.click();
 }
 firstCircle.click();
 setInterval(autoClick, 5000);
